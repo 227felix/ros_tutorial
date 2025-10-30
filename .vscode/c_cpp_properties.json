@@ -1,0 +1,30 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/homeL/2grenzin/ros/devel/include/**",
+        "/opt/ros/noetic/include/**",
+        "/homeL/2grenzin/ros/src/assignment3/include/**",
+        "/homeL/2grenzin/ros/src/upstream/bio_ik/include/**",
+        "/homeL/2grenzin/ros/src/upstream/robotiq/robotiq_2f_gripper_action_server/include/**",
+        "/homeL/2grenzin/ros/src/upstream/robotiq/robotiq_2f_gripper_control/include/**",
+        "/homeL/2grenzin/ros/src/upstream/robotiq/robotiq_3f_gripper_articulated_gazebo_plugins/include/**",
+        "/homeL/2grenzin/ros/src/upstream/robotiq/robotiq_3f_gripper_control/include/**",
+        "/homeL/2grenzin/ros/src/upstream/robotiq/robotiq_ethercat/include/**",
+        "/homeL/2grenzin/ros/src/upstream/robotiq/robotiq_ft_sensor/include/**",
+        "/homeL/2grenzin/ros/src/upstream/universal_robot/ur_kinematics/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

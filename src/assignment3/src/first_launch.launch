@@ -1,0 +1,9 @@
+<launch>
+
+
+  <node name="moveit_test" pkg="assignment3" type="moveit_test" respawn="false" output="screen">
+  </node>
+  <node name="collision" pkg="assignment3" type="collision" respawn="false" output="screen">
+  </node>
+
+</launch>

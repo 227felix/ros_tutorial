@@ -1,0 +1,8 @@
+prefix=/homeL/2grenzin/ros/devel
+
+Name: felix_pgk
+Description: Description of felix_pgk
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
