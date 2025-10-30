@@ -17,6 +17,7 @@ int main(int argc, char** argv)
   collision_object.header.frame_id = "table_top";
   collision_object.id = "box1";
 
+
     shape_msgs::SolidPrimitive primitive;
     primitive.type = shape_msgs::SolidPrimitive::BOX;
 
